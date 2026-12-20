@@ -15,12 +15,12 @@ $artikels = \App\Models\Article::query()
 @section("title","Artikel Smkn 1 Gedangan")
 @section("content")
     <section class="relative bg-no-repeat">
-       <div class="w-screen md:max-w-[95%]  p-2 md:py-16 flex md:flex-row justify-evenly flex-wrap">
-           <div class="md:pl-12 mt-20 md:mt-0 p-2 md:py-6 flex flex-wrap gap-3 flex-col sm:flex-row lg:flex-col w-full lg:w-2/3 ">
+       <div class="w-screen md:max-w-[95%] p-2 md:py-16 flex md:flex-row justify-evenly flex-wrap">
+           <div class="md:pl-12 mt-20 md:mt-0 p-2 md:py-6 flex flex-wrap gap-3 flex-col sm:flex-row lg:flex-col w-full lg:w-2/3">
             @foreach ($artikels as $artikel)
             <div class="w-full sm:w-[47%] border border-gray-200 lg:w-5/6 md:p-4 mt-6 md:mt-4">
                 <a data-aos="fade-up" data-aos-duration="1000" data-aos-anchor-placement="top-bottom" href="{{route("readArticle",$artikel->slug)}}" class="mb-2 text-xl font-semibold tracking-tight text-gray-900 dark:text-white hover:text-slate-600">{{ $artikel->title }}</a>
-                <p data-aos="fade-up" data-aos-duration="1000" data-aos-anchor-placement="top-bottom" class="mb-3 font-normal text-gray-700 dark:text-gray-400 text-xs md:text-sm ">dibuat pada {{ \Carbon\Carbon::parse($artikel->created_at)->translatedFormat('l, d F Y') }}
+                <p data-aos="fade-up" data-aos-duration="1000" data-aos-anchor-placement="top-bottom" class="mb-3 font-normal text-gray-700 dark:text-gray-400 text-xs md:text-sm">dibuat pada {{ \Carbon\Carbon::parse($artikel->created_at)->translatedFormat('l, d F Y') }}
                 </p>
                     @if (file_exists(public_path('storage/' . $artikel->image)) && $artikel->image)
                     <img data-aos="fade-up" data-aos-duration="1000" data-aos-anchor-placement="top-bottom" src="{{ asset('storage/' . $artikel->image) }}" class="object-cover w-full rounded-t-lg h-auto md:rounded-none md:rounded-s-lg" alt="{{ $artikel->title }}">
@@ -47,8 +47,8 @@ $artikels = \App\Models\Article::query()
                             <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m19 19-4-4m0-7A7 7 0 1 1 1 8a7 7 0 0 1 14 0Z"/>
                         </svg>
                     </div>
-                    <input   value="{{ request()->input('search') }}" type="search" name="search" id="default-search" class="block w-full p-4 ps-10 text-sm text-gray-900 border border-gray-300 rounded-lg bg-gray-50 focus:ring-blue-500 focus:border-blue-500 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500" placeholder="Cari Artikel" />
-                    <button type="submit" class="text-white absolute end-2.5 bottom-2.5 bg-black hover:bg-gray-800 focus:ring-4 focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm px-4 py-2 dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800">Cari</button>
+                    <input   value="{{ request()->input('search') }}" type="search" name="search" id="default-search" class="block w-full p-4 ps-10 text-sm text-gray-900 border border-gray-300 rounded-lg bg-gray-50 focus:border-brand-500 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:border-brand-500" placeholder="Cari Artikel" />
+                    <button type="submit" class="text-white absolute end-2.5 bottom-2.5 bg-black hover:bg-gray-800 focus:outline-none font-medium rounded-lg text-sm px-4 py-2 dark:bg-brand-500 dark:hover:bg-brand-600">Cari</button>
                 </div>
             </form>
 

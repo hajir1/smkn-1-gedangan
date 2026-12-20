@@ -6,7 +6,7 @@
 @section("content")
 
 
-<section class="w-full flex flex-col md:items-center flex-wrap ">
+<section class="w-full flex flex-col md:items-center flex-wrap">
     <div class="w-full flex justify-center mb-8 pt-20 md:pt-28">
         <x-heading-profil class="w-5/6 md:w-2/3 lg:w-2/3">galeri galeri</x-heading-profil>
     </div>

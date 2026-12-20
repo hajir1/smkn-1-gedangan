@@ -28,8 +28,8 @@
                     @php($selected = collect(old('kategori_id', $article->kategoris?->pluck('id')->all() ?? []))->map(fn ($id) => (int) $id)->all())
                     <div class="mt-2 space-y-2">
                         @foreach ($kategoris as $kategori)
-                            <label class="flex items-center gap-3 rounded-lg px-3 py-2 ring-1 ring-slate-200 has-[:checked]:bg-brand-50 has-[:checked]:ring-brand-300">
-                                <input type="checkbox" name="kategori_id[]" value="{{ $kategori->id }}" class="rounded border-slate-300 text-brand-700 focus:ring-brand-500" @checked(in_array($kategori->id, $selected))>
+                            <label class="flex items-center gap-3 rounded-lg px-3 py-2 border border-slate-200 has-[:checked]:bg-brand-50 has-[:checked]:border-brand-300">
+                                <input type="checkbox" name="kategori_id[]" value="{{ $kategori->id }}" class="rounded border-slate-300 text-brand-700" @checked(in_array($kategori->id, $selected))>
                                 <span class="text-sm font-medium capitalize text-slate-700">{{ $kategori->nama }}</span>
                             </label>
                         @endforeach

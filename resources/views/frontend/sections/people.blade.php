@@ -5,8 +5,8 @@
             @foreach ($people as $person)
                 <figure class="card overflow-hidden" data-aos="fade-up" data-aos-delay="{{ ($loop->index % 3) * 60 }}">
                     <x-media :path="$person->photo" :alt="$person->nama" class="aspect-[4/5] w-full object-top" icon="user" />
-                    <figcaption class="border-t-2 border-gold-400 p-3 text-center">
-                        <p class="text-sm font-semibold capitalize text-brand-950">{{ $person->nama }}</p>
+                    <figcaption class="border-t-2 border-brand-500 p-3 text-center">
+                        <p class="text-sm font-semibold capitalize text-slate-900">{{ $person->nama }}</p>
                         <p class="text-xs capitalize text-slate-500">{{ $person->jabatan }}</p>
                     </figcaption>
                 </figure>

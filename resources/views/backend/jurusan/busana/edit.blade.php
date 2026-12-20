@@ -16,7 +16,7 @@
                 @csrf
                 @method("PUT")
                     <div class="grid grid-cols-12 space-y-5 gap-2">
-                        <div class="col-span-7 ">
+                        <div class="col-span-7">
                             <div>
                                 <x-input-label value="Nama Jurusan"></x-input-label>
                                 <x-text-input type="text" id="judul" class="block mt-1 w-full" name="judul" :value="old('judul',$busana->judul)" required  />
@@ -55,7 +55,7 @@
                         </div>
                         <div class="col-span-10">
                                 <x-input-label value="Konten"></x-input-label>
-                                <div id="editor" class="mt-1 bg-white shadow-md block w-full px-3 py-2 border border-gray-300 rounded-md text-gray-700 dark:bg-gray-800 dark:text-gray-200 focus:border-blue-500 focus:outline-none" style="height: 300px;">
+                                <div id="editor" class="mt-1 bg-white block w-full px-3 py-2 border border-gray-300 rounded-md text-gray-700 dark:bg-gray-800 dark:text-gray-200 focus:border-brand-500 focus:outline-none" style="height: 300px;">
                                     {!! old('konten', $busana->konten) !!}
 
                                 </div>
@@ -82,7 +82,7 @@
                 <!-- Tombol Submit -->
                 <div class="w-11/12 mt-4 mb-8">
                     <button type="submit"
-                            class="inline-block px-6 py-2 text-white bg-yellow-500 rounded-lg hover:bg-yellow-600 focus:bg-yellow-500 shadow-md transition-all duration-200 focus:outline-none">
+                            class="inline-block px-6 py-2 text-white bg-brand-500 rounded-lg hover:bg-brand-600 focus:bg-brand-500 transition-all duration-200 focus:outline-none">
                         Ubah Jurusan Busana
                     </button>
                 </div>

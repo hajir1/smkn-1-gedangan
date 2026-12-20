@@ -7,7 +7,7 @@
 @section("content")
     <section class="relative bg-no-repeat">
        <div class="w-screen md:max-w-[95%] p-2 md:py-16 flex md:flex-row justify-evenly flex-wrap">
-            <div class="md:pl-12 mt-20  md:py-6 flex flex-col w-full md:w-11/12 lg:w-2/3">
+            <div class="md:pl-12 mt-20 md:py-6 flex flex-col w-full md:w-11/12 lg:w-2/3">
                 <p data-aos="fade-up" data-aos-duration="1000" data-aos-anchor-placement="top-bottom" class="text-xl font-semibold capitalize tracking-tight text-gray-900 dark:text-white">{{ $article->title }}</p>
                 <p data-aos="fade-up" data-aos-duration="1000" data-aos-anchor-placement="top-bottom" class="mb-5 mt-2 md:mt-0 font-normal text-xs text-gray-700 dark:text-gray-400">dibuat pada {{ \Carbon\Carbon::parse($article->created_at)->translatedFormat('l, d F Y') }}
                 </p>
@@ -37,13 +37,13 @@
                 </li>
               @endforeach
             </ul>
-            <h2 class="w-full text-center my-5 md:my-4  text-xl uppercase font-semibold text-gray-900 dark:text-white">Artikel Terbaru </h2>
+            <h2 class="w-full text-center my-5 md:my-4 text-xl uppercase font-semibold text-gray-900 dark:text-white">Artikel Terbaru </h2>
             @foreach ($articleTerbarus as $articleTerbaru)
-                        <a href="{{route("readArticle",$articleTerbaru->slug)}}" class="flex items-center bg-white border border-gray-200 mt-3 rounded-lg shadow md:flex-row hover:bg-gray-100 dark:border-gray-700 dark:bg-gray-800 dark:hover:bg-gray-700 w-full  lg:w-full">
+                        <a href="{{route("readArticle",$articleTerbaru->slug)}}" class="flex items-center bg-white border border-gray-200 mt-3 rounded-lg md:flex-row hover:bg-gray-100 dark:border-gray-700 dark:bg-gray-800 dark:hover:bg-gray-700 w-full lg:w-full">
                             @if (file_exists(public_path('storage/' . $articleTerbaru->image)) && $articleTerbaru->image)
                             <img data-aos="fade-up" data-aos-duration="1000" data-aos-anchor-placement="top-bottom" class="object-cover w-20 h-20 rounded-t-lg md rounded-md" src="{{ asset('storage/' . $articleTerbaru->image) }}">
                         @else
-                            <div data-aos="fade-up" data-aos-duration="1000" data-aos-anchor-placement="top-bottom" class="bg-gray-200 h-20 w-20 grid place-content-center text-xs ">
+                            <div data-aos="fade-up" data-aos-duration="1000" data-aos-anchor-placement="top-bottom" class="bg-gray-200 h-20 w-20 grid place-content-center text-xs">
                                 <span>No Image</span> <!-- Pesan fallback -->
                             </div>
                         @endif

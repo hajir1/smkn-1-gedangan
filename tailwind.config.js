@@ -1,6 +1,12 @@
 import defaultTheme from 'tailwindcss/defaultTheme';
 import forms from '@tailwindcss/forms';
 
+/*
+ * CATATAN: proyek ini memakai Tailwind v4, yang membaca token dari blok @theme
+ * di resources/css/app.css (sumber kebenaran untuk warna & ukuran font).
+ * File ini hanya dipertahankan agar tooling lama tidak error; nilainya
+ * disamakan dengan app.css.
+ */
 /** @type {import('tailwindcss').Config} */
 export default {
     content: [
@@ -11,19 +17,24 @@ export default {
         './app/Cms/**/*.php',
     ],
     theme: {
+        // Hanya 7 ukuran font (px): 12, 14, 16, 18, 22, 28, 42
+        fontSize: {
+            xs: ['12px', '18px'],
+            sm: ['14px', '22px'],
+            base: ['16px', '26px'],
+            lg: ['18px', '28px'],
+            xl: ['22px', '30px'],
+            '2xl': ['28px', '36px'],
+            '3xl': ['42px', '48px'],
+        },
         extend: {
             colors: {
-                // Biru tua khas seragam & identitas sekolah
+                // Satu warna merek: #0790DA (500)
                 brand: {
-                    50: '#eef4fb', 100: '#d9e5f4', 200: '#b6cbe8', 300: '#87a7d6', 400: '#557cbf',
-                    500: '#355ea6', 600: '#26498a', 700: '#1f3b70', 800: '#1b315c', 900: '#172a4c', 950: '#0d1a31',
+                    50: '#eef7fc', 100: '#daeef9', 200: '#b5def4', 300: '#88caed', 400: '#4aaee4',
+                    500: '#0790da', 600: '#067cbb', 700: '#056599', 800: '#044e76', 900: '#033a57', 950: '#022539',
                 },
-                // Aksen emas
-                gold: {
-                    50: '#fdf8ec', 100: '#f9ecc9', 200: '#f2d68e', 300: '#ebbd55', 400: '#e5a82f',
-                    500: '#d68b1a', 600: '#b96b13', 700: '#994f14', 800: '#7d3f17', 900: '#683516',
-                },
-                paper: '#f7f5f0',
+                paper: '#fafafa',
             },
             fontFamily: {
                 sans: ['"Plus Jakarta Sans"', ...defaultTheme.fontFamily.sans],

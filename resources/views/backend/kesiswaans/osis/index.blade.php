@@ -6,7 +6,7 @@
 @section("content")
 <div id="main" class="main-content relative flex-1">
         <x-titlepage title="data osis" quote="data osis yang ada di smkn 1 gedangan" isRoute="true" nameRoute="Tambah Photo" href="{{ route('osisPhoto.create') }}"></x-titlepage>
-        <div class="relative overflow-x-auto shadow-md sm:rounded-lg flex flex-col items-center mt-10 p-5">
+        <div class="relative overflow-x-auto sm:rounded-lg border border-slate-200 flex flex-col items-center mt-10 p-5">
             <table class="w-full text-sm text-left">
                 <thead class="text-xs text-white uppercase bg-black">
                     <tr>
@@ -21,7 +21,7 @@
                             <td class="px-6 text-center py-4">{{ $loop->iteration }}</td>
                             <td class="px-6 text-center py-4">
                                 <div class="flex justify-center">@if (file_exists(public_path('storage/' . $op->photo)) && $op->photo)
-                                <img class="w-10  duration-700  rounded-md object-cover h-10" src="{{ asset("storage/" . $op->photo) }}" alt="">
+                                <img class="w-10 duration-700 rounded-md object-cover h-10" src="{{ asset("storage/" . $op->photo) }}" alt="">
                                 @else
                                 <div class="bg-gray-200 w-10 h-10 rounded-md grid place-content-center">
                                 <span></span> <!-- Pesan fallback -->
@@ -46,7 +46,7 @@
                 <div class="prose mb-3 text-gray-900 dark:text-gray-400 mt-6">{!!$osis->konten!!}</div>
                 <div class="items-center pb-6">
      
-                     <a href="{{ route('osis.edit', [Crypt::encrypt($osis->id)]) }}" class="bg-yellow-500 hover:bg-yellow-600 dark:text-yellow-400 text-white py-2.5 px-4 rounded-md shadow-md transition-all duration-200 capitalize">Ubah Data Osis</a>
+                     <a href="{{ route('osis.edit', [Crypt::encrypt($osis->id)]) }}" class="bg-brand-500 hover:bg-brand-600 dark:text-brand-400 text-white py-2.5 px-4 rounded-md transition-all duration-200 capitalize">Ubah Data Osis</a>
                  </div>
             </div>
         </div>
@@ -63,7 +63,7 @@
                 text: "Data Photo ini akan dihapus secara permanen!",
                 icon: 'warning',
                 showCancelButton: true,
-                confirmButtonColor: '#3085d6',
+                confirmButtonColor: '#0790DA',
                 cancelButtonColor: '#d33',
                 confirmButtonText: 'Ya, hapus!',
                 cancelButtonText: 'Tidak , Batal',

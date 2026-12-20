@@ -8,23 +8,23 @@
             <dl class="mt-8 space-y-4 text-sm">
                 <div class="flex gap-3">
                     <span class="grid h-10 w-10 shrink-0 place-content-center rounded-full bg-brand-50 text-brand-700"><x-icon name="map-pin" /></span>
-                    <div><dt class="font-semibold text-brand-950">Alamat</dt><dd class="text-slate-500">{{ config('school.address') }}</dd></div>
+                    <div><dt class="font-semibold text-slate-900">Alamat</dt><dd class="text-slate-500">{{ config('school.address') }}</dd></div>
                 </div>
                 @if (config('school.phone'))
                     <div class="flex gap-3">
                         <span class="grid h-10 w-10 shrink-0 place-content-center rounded-full bg-brand-50 text-brand-700"><x-icon name="phone" /></span>
-                        <div><dt class="font-semibold text-brand-950">Telepon</dt><dd class="text-slate-500">{{ config('school.phone') }}</dd></div>
+                        <div><dt class="font-semibold text-slate-900">Telepon</dt><dd class="text-slate-500">{{ config('school.phone') }}</dd></div>
                     </div>
                 @endif
                 @if (config('school.email'))
                     <div class="flex gap-3">
                         <span class="grid h-10 w-10 shrink-0 place-content-center rounded-full bg-brand-50 text-brand-700"><x-icon name="mail" /></span>
-                        <div><dt class="font-semibold text-brand-950">Email</dt><dd class="text-slate-500">{{ config('school.email') }}</dd></div>
+                        <div><dt class="font-semibold text-slate-900">Email</dt><dd class="text-slate-500">{{ config('school.email') }}</dd></div>
                     </div>
                 @endif
             </dl>
 
-            <div class="mt-8 overflow-hidden rounded-2xl ring-1 ring-slate-200">
+            <div class="mt-8 overflow-hidden rounded-2xl border border-slate-200">
                 <iframe src="{{ config('school.maps_embed') }}" title="Peta lokasi {{ config('school.name') }}" class="h-56 w-full" style="border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
             </div>
         </div>
@@ -59,7 +59,7 @@
                     </form>
                 @else
                     <div class="flex flex-col items-center py-10 text-center">
-                        <span class="grid h-14 w-14 place-content-center rounded-full bg-gold-100 text-gold-700"><x-icon name="mail" class="h-7 w-7" /></span>
+                        <span class="grid h-14 w-14 place-content-center rounded-full bg-brand-50 text-brand-700"><x-icon name="mail" class="h-7 w-7" /></span>
                         <h3 class="mt-5 font-display text-2xl font-semibold">Masuk untuk mengirim pesan</h3>
                         <p class="mt-2 max-w-md text-sm text-slate-500">Untuk mencegah spam, formulir kontak hanya dapat digunakan oleh pengguna yang sudah memiliki akun terverifikasi.</p>
                         <div class="mt-6 flex flex-wrap justify-center gap-3">

@@ -36,7 +36,7 @@
                
                 <div class="col-span-10">
                      <x-input-label value="Konten"></x-input-label>
-                    <div id="editor" class="mt-1 shadow-md bg-white block w-full px-3 py-2 border border-gray-300 rounded-md focus:border-blue-500 focus:outline-none" style="height: 300px;">
+                    <div id="editor" class="mt-1 bg-white block w-full px-3 py-2 border border-gray-300 rounded-md focus:border-brand-500 focus:outline-none" style="height: 300px;">
                     </div>
                     <input type="hidden" name="text_content" id="text_content">
                     @error('text_content')
@@ -51,7 +51,7 @@
                     @foreach ($kategoris as $kategori)
                     <li class="w-full bg-white border-b border-gray-300 rounded-t-lg dark:border-gray-600">
                       <div class="flex items-center ps-3">
-                          <input id="kategori_id" type="checkbox" name="kategori_id[]" value="{{$kategori->id}}" class="w-4 h-4 text-blue-600 bg-gray-100 ml-2 border-gray-500 rounded focus:ring-blue-500 dark:focus:ring-blue-600 dark:ring-offset-gray-700 dark:focus:ring-offset-gray-700 focus:ring-2 dark:bg-gray-600 dark:border-gray-500">
+                          <input id="kategori_id" type="checkbox" name="kategori_id[]" value="{{$kategori->id}}" class="w-4 h-4 text-brand-700 bg-gray-100 ml-2 border-gray-500 rounded dark:bg-gray-600 dark:border-gray-500">
                           <label for="kategori_id" class="w-full ml-5 py-3 ms-2 text-sm font-medium text-gray-900 dark:text-gray-300">{{$kategori->nama}}</label>
                       </div>
                   </li>
@@ -67,7 +67,7 @@
                 <!-- Tombol Submit -->
                 <div class="col-span-6">
                     <button type="submit"
-                            class="inline-block px-6 py-2 text-white bg-blue-600 rounded-lg shadow hover:bg-blue-700 focus:bg-blue-700 focus:outline-none">
+                            class="inline-block px-6 py-2 text-white bg-brand-500 rounded-lg hover:bg-brand-600 focus:bg-brand-600 focus:outline-none">
                         Tambah Artikel
                     </button>
                 </div>

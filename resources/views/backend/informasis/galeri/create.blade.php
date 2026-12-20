@@ -5,7 +5,7 @@
 @section("title","Guru")
 
 @section("content")
-    <div id="main" class="main-content flex-1 ">
+    <div id="main" class="main-content flex-1">
         <x-titlepage title="galeri nega" quote="tambah data galeri di smkn 1 gedangan" isRoute="route" nameRoute="List Galeri" href="{{ route('galeri.index') }}"></x-titlepage>
             <div class="p-4 md:p-5">
                 <form class="space-y-4" enctype="multipart/form-data" method="post" action="{{route("galeri.store")}}">
@@ -23,7 +23,7 @@
                             </div>
 
                           </div>  
-                          <button type="submit" class=" text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm px-5 py-2.5 text-center dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800">Tambah Galeri Baru</button>
+                          <button type="submit" class="text-white bg-brand-500 hover:bg-brand-600 focus:outline-none font-medium rounded-lg text-sm px-5 py-2.5 text-center dark:bg-brand-500 dark:hover:bg-brand-600">Tambah Galeri Baru</button>
                         </form>
                     </div>
     </div>

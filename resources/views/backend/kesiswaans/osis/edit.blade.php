@@ -7,7 +7,7 @@
 @section("title","Osis")
 
 @section("content")
-    <div id="main" class="main-content flex-1 ">
+    <div id="main" class="main-content flex-1">
         <x-titlepage title="data osis" quote="ubah data osis yang ada di smkn 1 gedangan " isRoute="true" nameRoute="Back" href="{{ route('osis.index') }}"></x-titlepage>
         <div class="w-full p-5">
             <form id="form" action="{{ route('osis.update',[Crypt::encrypt($osis->id)]) }}" class="mt-4 w-full flex flex-col" method="POST" enctype="multipart/form-data">
@@ -16,7 +16,7 @@
                 <div class="grid grid-cols-12 space-y-5">
                     <div class="col-span-10">
                     <x-input-label value="Konten"></x-input-label>
-                    <div id="editor" class="mt-1 bg-white shadow-md  block w-full px-3 py-2 border border-gray-300 rounded-md text-gray-700 focus:border-blue-500 focus:outline-none" style="height: 300px;">
+                    <div id="editor" class="mt-1 bg-white block w-full px-3 py-2 border border-gray-300 rounded-md text-gray-700 focus:border-brand-500 focus:outline-none" style="height: 300px;">
                         {!! old('konten', $osis->konten) !!}
 
                     </div>
@@ -27,7 +27,7 @@
                 <!-- Tombol Submit -->
                 <div class="mt-4 mb-8">
                     <button type="submit"
-                            class="inline-block px-6 py-2 text-white bg-yellow-500 rounded-lg shadow-md hover:bg-yellow-600  focus:bg-yellow-500 transition-all duration-200 focus:outline-none">
+                            class="inline-block px-6 py-2 text-white bg-brand-500 rounded-lg hover:bg-brand-600 focus:bg-brand-500 transition-all duration-200 focus:outline-none">
                         Ubah Data Osis
                     </button>
                 </div>

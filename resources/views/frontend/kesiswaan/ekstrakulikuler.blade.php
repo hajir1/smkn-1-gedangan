@@ -15,7 +15,7 @@
                 <div class="swiper-wrapper">
                     @foreach ($ekstraPhotos as $ep)
                         @if (file_exists(public_path('storage/' . $ep->photo)) && $ep->photo)
-                        <div class="swiper-slide ">
+                        <div class="swiper-slide">
 
                             <img class="relative left-1/2 -translate-x-1/2 w-11/12 sm:w-5/6 rounded-md object-cover my-5" src="{{ asset('storage/' . $ep->photo) }}" alt="">
                         </div>

@@ -16,7 +16,7 @@
                 @method("PUT")
                 <div class="mb-4 w-full">
                     <x-input-label value="Konten"></x-input-label>
-                    <div id="editor" class="mt-1 block w-full px-3 py-2 border  border-gray-300 rounded-md text-gray-700  focus:border-blue-500 focus:outline-none" style="height: 300px;">
+                    <div id="editor" class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md text-gray-700 focus:border-brand-500 focus:outline-none" style="height: 300px;">
                         {!! old('konten', $profil->konten) !!}
                     </div>
                     <input type="hidden" name="konten" id="konten">
@@ -44,7 +44,7 @@
                 <!-- Tombol Submit -->
                 <div class="mt-4 mb-8">
                     <button type="submit"
-                            class="inline-block px-6 py-2 text-white bg-yellow-500 rounded-lg shadow-lg hover:bg-yellow-600 transition-all duration-150 focus:bg-yellow-700 focus:outline-none">
+                            class="inline-block px-6 py-2 text-white bg-brand-500 rounded-lg hover:bg-brand-600 transition-all duration-150 focus:bg-brand-600 focus:outline-none">
                         Ubah Data Profil
                     </button>
                 </div>

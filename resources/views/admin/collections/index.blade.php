@@ -42,7 +42,7 @@
                     <div class="flex items-start justify-between gap-2 p-4">
                         <div class="min-w-0">
                             @foreach ($columns as $column)
-                                <p class="{{ $loop->first ? 'font-semibold text-brand-950' : 'text-xs text-slate-500' }} truncate">{{ $item->{$column->name} }}</p>
+                                <p class="{{ $loop->first ? 'font-semibold text-slate-900' : 'text-xs text-slate-500' }} truncate">{{ $item->{$column->name} }}</p>
                             @endforeach
                             @if (! $columns)
                                 <p class="text-xs text-slate-500">{{ $item->created_at?->translatedFormat('d M Y') }}</p>
@@ -68,7 +68,7 @@
                         <tr>
                             <td class="text-slate-400">{{ $items->firstItem() + $loop->index }}</td>
                             @foreach ($columns as $column)
-                                <td class="{{ $loop->first ? 'font-semibold text-brand-950' : '' }}">
+                                <td class="{{ $loop->first ? 'font-semibold text-slate-900' : '' }}">
                                     @if ($column->type === 'url')
                                         <a href="{{ $item->{$column->name} }}" target="_blank" rel="noopener noreferrer" class="text-brand-700 hover:underline">{{ \Illuminate\Support\Str::limit($item->{$column->name}, 45) }}</a>
                                     @else

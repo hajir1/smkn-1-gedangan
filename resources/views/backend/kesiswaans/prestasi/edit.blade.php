@@ -5,7 +5,7 @@
 @section("title","Prestasi")
 
 @section("content")
-    <div id="main" class="main-content flex-1 ">
+    <div id="main" class="main-content flex-1">
         <x-titlepage title="prestasi prestasi" quote="ubah data prestasi di smkn 1 gedangan" isRoute="route" nameRoute="List prestasi" href="{{ route(name: 'prestasi.index') }}"></x-titlepage>
             <div class="p-4 md:p-5">
                 <form class="space-y-4" enctype="multipart/form-data" method="post" action="{{route("prestasi.update",Crypt::encrypt($prestasi->id))}}">
@@ -33,7 +33,7 @@
                                 <x-input-error :messages="$errors->get('penyelenggara')" class="mt-2" />
                             </div>
                           </div>  
-                          <button type="submit" class=" text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm px-5 py-2.5 text-center ">Ubah Data Prestasi</button>
+                          <button type="submit" class="text-white bg-brand-500 hover:bg-brand-600 focus:outline-none font-medium rounded-lg text-sm px-5 py-2.5 text-center">Ubah Data Prestasi</button>
                         </form>    
             </div>
     </div>

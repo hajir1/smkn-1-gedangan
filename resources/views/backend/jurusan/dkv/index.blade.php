@@ -7,7 +7,7 @@
 @section("title","Jurusan Dkv")
 
 @section("content")
-    <div id="main" class="main-content flex-1 ">
+    <div id="main" class="main-content flex-1">
         <x-titlepage title="{{ $dkv->judul }}" quote="data jurusan dkv di smkn 1 gedangan "></x-titlepage>
         <div class="w-full p-5">
 
@@ -22,7 +22,7 @@
                 @if (file_exists(public_path('storage/' . $dkv->photo_kaprog)) && $dkv->photo_kaprog)
                 <img src="{{ asset('storage/' . $dkv->photo_kaprog) }}" class="object-cover w-52 rounded-t-lg md:rounded-s-lg mt-8" alt="{{ $dkv->photo_kaprog }}">
                 @else
-                            <div class="w-52 mt-8 bg-gray-200 grid place-content-center h-64 ">
+                            <div class="w-52 mt-8 bg-gray-200 grid place-content-center h-64">
                                 <span>No Image</span> <!-- Pesan fallback -->
                             </div>
                 @endif
@@ -37,7 +37,7 @@
 
             <div class="items-center pb-6">
 
-                <a href="{{ route('dkv.edit', [Crypt::encrypt($dkv->id)]) }}" class="bg-yellow-500 hover:bg-yellow-600 dark:text-yellow-400 ml-4 text-white py-2.5 px-4 rounded-md shadow-md transition-all duration-200">Ubah Jurusan Dkv</a>
+                <a href="{{ route('dkv.edit', [Crypt::encrypt($dkv->id)]) }}" class="bg-brand-500 hover:bg-brand-600 dark:text-brand-400 ml-4 text-white py-2.5 px-4 rounded-md transition-all duration-200">Ubah Jurusan Dkv</a>
             </div>
         </div>
 @endsection

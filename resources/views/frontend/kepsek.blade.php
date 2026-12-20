@@ -11,11 +11,11 @@
                     <div class="grid gap-8 p-6 sm:p-10 md:grid-cols-[14rem_1fr]">
                         <div>
                             <x-media :path="$kepsek->photo" :alt="$kepsek->nama" class="aspect-[3/4] w-full rounded-2xl object-top" icon="user" />
-                            <p class="mt-4 font-display text-xl font-semibold text-brand-950">{{ $kepsek->nama }}</p>
-                            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-gold-600">Kepala Sekolah</p>
+                            <p class="mt-4 font-display text-xl font-semibold text-slate-900">{{ $kepsek->nama }}</p>
+                            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-brand-700">Kepala Sekolah</p>
                         </div>
                         <div>
-                            <x-icon name="quote" class="h-10 w-10 text-gold-400" />
+                            <x-icon name="quote" class="h-10 w-10 text-brand-400" />
                             <div class="richtext mt-2">{!! $kepsek->sambutan !!}</div>
                         </div>
                     </div>

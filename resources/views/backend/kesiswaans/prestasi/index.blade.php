@@ -6,7 +6,7 @@
 @section("content")
 <div id="main" class="main-content relative flex-1">
         <x-titlepage title="prestasi prestasi" quote="data prestasi siswa/siswi smkn 1 gedangan" isRoute="route" nameRoute="Tambah prestasi" href="{{ route('prestasi.create') }}"></x-titlepage>
-        <div class="relative overflow-x-auto shadow-md sm:rounded-lg flex flex-col items-center mt-10 p-5">
+        <div class="relative overflow-x-auto sm:rounded-lg border border-slate-200 flex flex-col items-center mt-10 p-5">
             <table class="w-full text-sm text-left">
                 <thead class="text-xs text-white uppercase bg-black">
                     <tr>
@@ -28,7 +28,7 @@
                             <td class="px-6 text-center py-4">{{ $prestasi->penyelenggara }}</td>
                            
                             <td class="px-6 text-center flex gap-2 py-4 justify-center">
-                                <a href="{{ route('prestasi.edit', [Crypt::encrypt($prestasi->id)]) }}" class="text-yellow-500 hover:text-yellow-600 dark:text-blue-400 ml-4">Edit</a>
+                                <a href="{{ route('prestasi.edit', [Crypt::encrypt($prestasi->id)]) }}" class="text-brand-700 hover:text-brand-800 dark:text-brand-400 ml-4">Edit</a>
                                 <form id="delete-form-{{ $prestasi->id }}" action="{{ route('prestasi.destroy', [Crypt::encrypt($prestasi->id)]) }}" method="POST" class="inline">
                                     @csrf
                                     @method('delete')
@@ -55,7 +55,7 @@
                 text: "Data prestasi ini akan dihapus secara permanen!",
                 icon: 'warning',
                 showCancelButton: true,
-                confirmButtonColor: '#3085d6',
+                confirmButtonColor: '#0790DA',
                 cancelButtonColor: '#d33',
                 confirmButtonText: 'Ya, hapus!',
                 cancelButtonText: 'Tidak , Batal',

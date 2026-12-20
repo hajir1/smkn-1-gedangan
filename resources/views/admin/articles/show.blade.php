@@ -14,7 +14,7 @@
         <x-media :path="$article->image" :alt="$article->title" class="max-h-[28rem] w-full" />
         <div class="p-6 sm:p-10">
             <div class="flex flex-wrap gap-2">@foreach ($article->kategoris as $k)<span class="chip capitalize">{{ $k->nama }}</span>@endforeach</div>
-            <h2 class="mt-3 font-display text-3xl font-semibold">{{ $article->title }}</h2>
+            <h2 class="mt-3 font-display text-2xl font-semibold">{{ $article->title }}</h2>
             <p class="mt-2 text-sm text-slate-500">{{ $article->writer?->name ?? 'Admin' }} · {{ $article->created_at->translatedFormat('d F Y') }} · {{ number_format($article->view) }} kali dibaca</p>
             <div class="richtext mt-8">{!! $article->text_content !!}</div>
         </div>

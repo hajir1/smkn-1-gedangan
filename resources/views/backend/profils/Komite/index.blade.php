@@ -7,10 +7,10 @@
     <div id="main" class="main-content relative flex-1">
         <x-titlepage title="Komite komite" quote="seluruh komite smkn 1 gedangan" isRoute="true" nameRoute="Tambah Komite" href="{{ route('komite.create') }}"></x-titlepage>
 
-        <div class="relative overflow-x-auto shadow-md sm:rounded-lg flex flex-col items-center p-5">
+        <div class="relative overflow-x-auto sm:rounded-lg border border-slate-200 flex flex-col items-center p-5">
             <x-heading-welcome classAdventage="md:my-6">Ketua Komite</x-heading-welcome>
             {{-- ketua komite --}}
-            <table class="w-full text-sm text-left ">
+            <table class="w-full text-sm text-left">
                 <thead class="text-xs uppercase bg-black text-white">
                     <tr>
                         <th scope="col" class="px-6 text-center py-3">No.</th>
@@ -22,7 +22,7 @@
                 </thead>
                 <tbody>
                     <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700">
-                        <td class="px-6 text-center py-4 ">1</td>
+                        <td class="px-6 text-center py-4">1</td>
                         <td class="px-6 text-center py-4">{{ Str::words($ketuaKomite->nama, 3, '...') }}</td>
                         <td class="px-6 text-center py-4">{{ $ketuaKomite->jabatan }}</td>
                         <td class="px-6 text-center py-4">
@@ -36,20 +36,20 @@
                             </div>
                         </td>
                         <td class="px-6 text-center flex gap-2 py-4 justify-center">
-                            <div data-modal-target="u-kk" data-modal-toggle="u-kk" class="text-yellow-500 hover:text-yellow-600 dark:text-yellow-400 ml-4 cursor-pointer">Edit</div>
+                            <div data-modal-target="u-kk" data-modal-toggle="u-kk" class="text-brand-700 hover:text-brand-800 dark:text-brand-400 ml-4 cursor-pointer">Edit</div>
                         </td>
                     </tr>
                 </tbody>
             </table>
             <x-heading-welcome classAdventage="md:my-6">Komite - Komite</x-heading-welcome>
-            <table class="w-full text-sm text-left ">
+            <table class="w-full text-sm text-left">
                 <thead class="text-xs text-white uppercase bg-black">
                     <tr>
                         <th scope="col" class="px-6 text-center py-3">No.</th>
                         <th scope="col" class="px-6 text-center py-3">Nama</th>
                         <th scope="col" class="px-6 text-center py-3">Jabatan</th>
                         <th scope="col" class="px-6 text-center py-3">Photo</th>
-                        <th scope="col" class="px-6 text-center py-3 ">Aksi</th>
+                        <th scope="col" class="px-6 text-center py-3">Aksi</th>
                     </tr>
                 </thead>
                 <tbody>
@@ -61,7 +61,7 @@
                             <td class="px-6 text-center py-4">
                                 <div class="flex justify-center">
                                     @if (file_exists(public_path('storage/' . $komite->photo)) && $komite->photo)
-                                    <img class="w-10  duration-700  object-cover h-10" src="{{ asset("storage/" . $komite->photo) }}" alt="">
+                                    <img class="w-10 duration-700 object-cover h-10" src="{{ asset("storage/" . $komite->photo) }}" alt="">
                                     @else
                                     <div class="bg-gray-200 w-10 h-10 grid place-content-center">
                                         </div>
@@ -69,7 +69,7 @@
                                 </div>
                             </td>
                             <td class="px-6 text-center flex gap-2 py-4 justify-evenly">
-                                <a href="{{ route('komite.edit', [Crypt::encrypt($komite->id)]) }}" class="text-yellow-500 hover:text-yellow-600 dark:text-yellow-400 ml-4 transition-all duration-200">Edit</a>
+                                <a href="{{ route('komite.edit', [Crypt::encrypt($komite->id)]) }}" class="text-brand-700 hover:text-brand-800 dark:text-brand-400 ml-4 transition-all duration-200">Edit</a>
                                 <form id="delete-form-{{ $komite->id }}" action="{{ route('komite.destroy', [Crypt::encrypt($komite->id)]) }}" method="POST" class="inline">
                                     @csrf
                                     @method('delete')
@@ -82,13 +82,13 @@
                     @endforeach
                 </tbody>
             </table>
-            <div class=" pb-4">{{ $komites->links() }}</div>
+            <div class="pb-4">{{ $komites->links() }}</div>
         </div>
           {{-- update ketua komite --}}
           <div id="u-kk" tabindex="-1" aria-hidden="true" class="hidden overflow-y-auto overflow-x-hidden fixed bg-black bg-opacity-50 top-0 right-0 left-0 z-50 justify-center items-center w-full md:inset-0 h-[calc(100%-1rem)] max-h-full">
             <div class="relative p-4 w-full max-w-md max-h-full">
                 <!-- Modal content -->
-                <div class="relative bg-white rounded-lg shadow-sm dark:bg-gray-700">
+                <div class="relative bg-white rounded-lg border border-gray-200 dark:bg-gray-700">
                     <!-- Modal header -->
                     <div class="flex items-center justify-between p-4 md:p-5 border-b rounded-t dark:border-gray-600 border-gray-200">
                         <h3 class="text-xl font-semibold text-gray-900 dark:text-white">
@@ -123,7 +123,7 @@
                                     <x-input-error :messages="$errors->get('photo')" class="mt-2" />
                                     @if (file_exists(public_path('storage/' . $ketuaKomite->photo)) && $ketuaKomite->photo)
                                         <p class="mt-3">Photo saat ini : </p>
-                                        <img class="w-20 duration-700  rounded-md object-cover h-auto" src="{{ asset("storage/" . $ketuaKomite->photo) }}" alt="">
+                                        <img class="w-20 duration-700 rounded-md object-cover h-auto" src="{{ asset("storage/" . $ketuaKomite->photo) }}" alt="">
                                     @else
                                         <p class="mt-3">Photo saat ini : </p>
                                         <div class="bg-gray-200 w-20 h-14 grid place-content-center text-xs">
@@ -133,7 +133,7 @@
                                 </div>
                             </div>
                     
-                            <button type="submit" class="w-full text-white bg-yellow-700 hover:bg-yellow-800 focus:ring-4 focus:outline-none focus:ring-yellow-300 font-medium rounded-lg text-sm px-5 py-2.5 text-center dark:bg-yellow-600 dark:hover:bg-yellow-700 dark:focus:ring-yellow-800">Ubah</button>
+                            <button type="submit" class="w-full text-white bg-brand-500 hover:bg-brand-600 focus:outline-none font-medium rounded-lg text-sm px-5 py-2.5 text-center dark:bg-brand-500 dark:hover:bg-brand-600">Ubah</button>
 
                         </form>
                     </div>
@@ -151,7 +151,7 @@
                 text: "Data komite ini akan dihapus secara permanen!",
                 icon: 'warning',
                 showCancelButton: true,
-                confirmButtonColor: '#3085d6',
+                confirmButtonColor: '#0790DA',
                 cancelButtonColor: '#d33',
                 confirmButtonText: 'Ya, hapus!',
                 cancelButtonText: 'Tidak , Batal',

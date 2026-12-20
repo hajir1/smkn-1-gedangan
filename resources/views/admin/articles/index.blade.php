@@ -10,7 +10,7 @@
                 <input type="search" name="judul" value="{{ $judul }}" placeholder="Cari judul..." class="form-input w-64 rounded-full py-2 pl-9">
             </div>
             @foreach ($kategoris as $kategori)
-                <label class="inline-flex cursor-pointer items-center gap-1.5 rounded-full bg-slate-100 px-3 py-1.5 text-xs font-semibold capitalize text-slate-600 has-[:checked]:bg-brand-800 has-[:checked]:text-white">
+                <label class="inline-flex cursor-pointer items-center gap-1.5 rounded-full bg-slate-100 px-3 py-1.5 text-xs font-semibold capitalize text-slate-600 has-[:checked]:bg-brand-500 has-[:checked]:text-white">
                     <input type="checkbox" name="kategori_id[]" value="{{ $kategori->id }}" class="sr-only" @checked(in_array($kategori->id, $kategoriIds)) onchange="this.form.submit()">
                     {{ $kategori->nama }}
                 </label>
@@ -40,7 +40,7 @@
                             <div class="flex items-center gap-3">
                                 <x-media :path="$article->image" alt="" class="h-12 w-16 shrink-0 rounded-lg" />
                                 <div class="min-w-0">
-                                    <a href="{{ route('admin.articles.show', $article) }}" class="line-clamp-1 font-semibold text-brand-950 hover:text-brand-700">{{ $article->title }}</a>
+                                    <a href="{{ route('admin.articles.show', $article) }}" class="line-clamp-1 font-semibold text-slate-900 hover:text-brand-700">{{ $article->title }}</a>
                                     <p class="text-xs text-slate-400">{{ $article->created_at->translatedFormat('d M Y, H:i') }}</p>
                                 </div>
                             </div>
@@ -55,7 +55,7 @@
                         <td class="text-right">
                             <div class="inline-flex items-center gap-1">
                                 <a href="{{ route('readArticle', $article->slug) }}" target="_blank" rel="noopener" class="grid h-8 w-8 place-content-center rounded-lg text-slate-500 hover:bg-brand-50" aria-label="Lihat"><x-icon name="external" class="h-4 w-4" /></a>
-                                <a href="{{ route('admin.articles.edit', $article) }}" class="grid h-8 w-8 place-content-center rounded-lg text-slate-500 hover:bg-brand-50 hover:text-brand-800" aria-label="Ubah"><x-icon name="pencil" class="h-4 w-4" /></a>
+                                <a href="{{ route('admin.articles.edit', $article) }}" class="grid h-8 w-8 place-content-center rounded-lg text-slate-500 hover:bg-brand-50 hover:text-brand-700" aria-label="Ubah"><x-icon name="pencil" class="h-4 w-4" /></a>
                                 <form method="POST" action="{{ route('admin.articles.destroy', $article) }}" data-confirm="Artikel “{{ \Illuminate\Support\Str::limit($article->title, 50) }}” akan dihapus permanen.">
                                     @csrf @method('DELETE')
                                     <button class="grid h-8 w-8 place-content-center rounded-lg text-slate-500 hover:bg-rose-50 hover:text-rose-600" aria-label="Hapus"><x-icon name="trash" class="h-4 w-4" /></button>

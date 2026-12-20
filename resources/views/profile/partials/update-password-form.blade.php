@@ -1,6 +1,6 @@
 <section>
     <header>
-        <h2 class="font-display text-xl font-semibold text-brand-950">
+        <h2 class="font-display text-xl font-semibold text-slate-900">
             Ubah Kata Sandi
         </h2>
 

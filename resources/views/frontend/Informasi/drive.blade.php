@@ -12,12 +12,12 @@
     <div class="w-full flex justify-center flex-wrap">
         <div class="flex flex-col w-full p-2 lg:w-1/2">
            @foreach ($drives as $drive)
-           <div class=" md:ml-10 mt-2">
+           <div class="md:ml-10 mt-2">
                 <div class="flex items-center gap-2 font-semibold">
                     <p>{{$loop->iteration}}.</p>
                     <h2 class="dark:text-white text-lg">{{$drive->judul}}</h2>
                 </div>
-               <a href="{{$drive->link}}" class="inline-flex items-center text-sm text-blue-600 dark:text-blue-500 hover:underline">
+               <a href="{{$drive->link}}" class="inline-flex items-center text-sm text-brand-700 dark:text-brand-500 hover:underline">
                {{$drive->link}}</a>
            </div>
            @endforeach

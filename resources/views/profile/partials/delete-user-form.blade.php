@@ -1,6 +1,6 @@
 <section class="space-y-6">
     <header>
-        <h2 class="font-display text-xl font-semibold text-brand-950">
+        <h2 class="font-display text-xl font-semibold text-slate-900">
             Hapus Akun
         </h2>
 
@@ -22,7 +22,7 @@
             @csrf
             @method('delete')
 
-            <h2 class="font-display text-xl font-semibold text-brand-950">
+            <h2 class="font-display text-xl font-semibold text-slate-900">
                 Yakin ingin menghapus akun Anda?
             </h2>
 

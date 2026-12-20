@@ -31,6 +31,6 @@
         @include('partials.recaptcha')
 
         <x-primary-button class="w-full !py-3">Daftar</x-primary-button>
-        <p class="text-center text-sm text-slate-500">Sudah punya akun? <a href="{{ route('login') }}" class="font-semibold text-brand-700 hover:text-brand-900">Masuk</a></p>
+        <p class="text-center text-sm text-slate-500">Sudah punya akun? <a href="{{ route('login') }}" class="font-semibold text-brand-700 hover:text-brand-800">Masuk</a></p>
     </form>
 </x-guest-layout>

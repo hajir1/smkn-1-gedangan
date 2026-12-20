@@ -17,7 +17,7 @@
                                 <x-media :path="$galeri->photo" :alt="$galeri->judul" class="aspect-square w-full transition duration-500 group-hover:scale-105" />
                             </button>
                             <figcaption class="p-4">
-                                <p class="line-clamp-2 text-sm font-semibold text-brand-950">{{ $galeri->judul }}</p>
+                                <p class="line-clamp-2 text-sm font-semibold text-slate-900">{{ $galeri->judul }}</p>
                                 <p class="mt-1 text-xs text-slate-400">{{ $galeri->created_at?->translatedFormat('d F Y') }}</p>
                             </figcaption>
                         </figure>
@@ -27,9 +27,9 @@
             @endif
         </div>
 
-        <div x-show="open" x-cloak x-transition.opacity class="fixed inset-0 z-[60] flex flex-col items-center justify-center gap-4 bg-brand-950/90 p-4"
+        <div x-show="open" x-cloak x-transition.opacity class="fixed inset-0 z-[60] flex flex-col items-center justify-center gap-4 bg-slate-950/90 p-4"
              x-on:click="open = null" x-on:keydown.escape.window="open = null">
-            <img :src="open" alt="" class="max-h-[80vh] max-w-full rounded-xl shadow-2xl">
+            <img :src="open" alt="" class="max-h-[80vh] max-w-full rounded-xl">
             <p class="text-sm font-medium text-white" x-text="caption"></p>
         </div>
     </section>

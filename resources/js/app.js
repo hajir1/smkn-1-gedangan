@@ -8,7 +8,7 @@ import Swal from 'sweetalert2';
 window.Swal = Swal;
 window.Alpine = Alpine;
 
-const brand = '#1b315c';
+const brand = '#0790DA';
 
 /* -------------------------------------------------------------------------
  | Notifikasi flash dari session (dibaca dari <meta name="flash-*">),

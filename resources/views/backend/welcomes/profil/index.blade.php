@@ -8,7 +8,7 @@
 
 @section("content")
     <div id="main" class="main-content flex-1">
-        <div class="flex w-full justify-between items-center pt-4 ">
+        <div class="flex w-full justify-between items-center pt-4">
             <x-titlepage quote="profil smkn 1 gedangan" title="Data Profil"></x-titlepage>
         </div>
         <div class="w-3/4 p-5">
@@ -26,7 +26,7 @@
         
             <div class="items-center mb-6">
 
-                <a href="{{ route('profil.edit', [Crypt::encrypt($profil->id)]) }}" class="bg-yellow-500 hover:bg-yellow-600 dark:text-yellow-400 ml-4 text-white py-2.5 px-4 rounded-md shadow-md transition-all duration-200">Edit Profil</a>
+                <a href="{{ route('profil.edit', [Crypt::encrypt($profil->id)]) }}" class="bg-brand-500 hover:bg-brand-600 dark:text-brand-400 ml-4 text-white py-2.5 px-4 rounded-md transition-all duration-200">Edit Profil</a>
             </div>
         </div>
 @endsection

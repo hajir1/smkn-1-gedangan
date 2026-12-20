@@ -30,8 +30,8 @@
                     @foreach ($gurus as $guru)
                         <figure class="card card-hover overflow-hidden" data-aos="fade-up" data-aos-delay="{{ ($loop->index % 4) * 50 }}">
                             <x-media :path="$guru->photo" :alt="$guru->nama" class="aspect-[4/5] w-full object-top" icon="user" />
-                            <figcaption class="border-t-2 border-gold-400 p-4 text-center">
-                                <p class="font-semibold text-brand-950">{{ $guru->nama }}</p>
+                            <figcaption class="border-t-2 border-brand-500 p-4 text-center">
+                                <p class="font-semibold text-slate-900">{{ $guru->nama }}</p>
                                 <p class="mt-0.5 text-xs text-slate-500">{{ $guru->tugas }}</p>
                             </figcaption>
                         </figure>

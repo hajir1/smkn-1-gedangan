@@ -14,7 +14,7 @@
             <div class="relative">
                 @if (file_exists(public_path('storage/' . $kepsek->photo)) && $kepsek->photo)
                 <img class="rounded-t-lg w-4/5 md:w-full h-96 object-cover relative left-1/2 -translate-x-1/2" src="{{asset("storage/" . $kepsek->photo)}}" alt="" />
-                <div style="box-shadow:inset 10px 10px 100px relative left-1/2 -translate-x-1/2 rgba(0, 0, 0, 0.6)" class=" dark:from-blue-900 w-4/5 h-full absolute top-0 left-0 z-0"></div>
+                <div class="dark:from-slate-900 w-4/5 h-full absolute top-0 left-0 z-0"></div>
             @else
                 <div class="bg-gray-200 w-64 sm:w-96 h-96 relative left-1/2 -translate-x-1/2 grid place-content-center">
                     <span>No Image</span> <!-- Pesan fallback -->

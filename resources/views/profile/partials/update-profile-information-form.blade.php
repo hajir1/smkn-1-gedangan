@@ -1,6 +1,6 @@
 <section>
     <header>
-        <h2 class="font-display text-xl font-semibold text-brand-950">
+        <h2 class="font-display text-xl font-semibold text-slate-900">
             Informasi Profil
         </h2>
 
@@ -33,7 +33,7 @@
                     <p class="text-sm mt-2 text-gray-800">
                         Email Anda belum diverifikasi.
 
-                        <button form="send-verification" class="underline text-sm text-gray-600 hover:text-gray-900 rounded-md focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500">
+                        <button form="send-verification" class="underline text-sm text-gray-600 hover:text-gray-900 rounded-md focus:outline-none">
                             Klik di sini untuk mengirim ulang email verifikasi.
                         </button>
                     </p>

@@ -10,7 +10,7 @@
 </head>
 <body class="w-full p-2 min-h-screen flex flex-wrap flex-col justify-center items-center">
     <img src="{{asset("img/static_smkn1Gedangan.jpg")}}" class="w-20 h-20 bg-white" alt="" srcset="">
-    <h1 id="title" class="text-2xl md:text-4xl my-4">Verify You're Not a Robot</h1>
+    <h1 id="title" class="text-2xl md:text-3xl my-4">Verify You're Not a Robot</h1>
     <form id="captchaForm" class="flex flex-col" action="{{ route('captcha.store') }}" method="POST">
         @csrf
         <div  class="g-recaptcha" data-callback="onCaptchaSuccess" data-sitekey="{{ config('captcha.sitekey') }}" ></div>

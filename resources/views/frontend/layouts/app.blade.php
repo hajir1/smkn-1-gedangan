@@ -11,7 +11,7 @@
     <meta property="og:description" content="@yield('description', config('school.tagline'))">
     <meta property="og:type" content="website">
     <meta property="og:image" content="@yield('og_image', asset('img/static_icon.png'))">
-    <meta name="theme-color" content="#0d1a31">
+    <meta name="theme-color" content="#0790DA">
     <link rel="icon" href="{{ asset('img/static_icon.png') }}" type="image/png">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -23,7 +23,7 @@
     @stack('head')
 </head>
 <body class="min-h-screen">
-    <a href="#konten" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-brand-900">Lewati ke konten</a>
+    <a href="#konten" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[60] focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-brand-800">Lewati ke konten</a>
 
     @include('frontend.partials.navbar', ['transparent' => $transparentNav ?? false])
 
@@ -39,7 +39,7 @@
 
     <button type="button" x-data="{ show: false }" x-on:scroll.window="show = window.scrollY > 600" x-show="show" x-cloak x-transition.opacity
         x-on:click="window.scrollTo({ top: 0, behavior: 'smooth' })"
-        class="fixed bottom-6 right-5 z-40 grid h-11 w-11 place-content-center rounded-full bg-brand-900 text-gold-300 shadow-lg ring-1 ring-white/10 transition hover:bg-brand-800"
+        class="fixed bottom-6 right-5 z-40 grid h-11 w-11 place-content-center rounded-full bg-brand-500 text-white transition hover:bg-brand-600"
         aria-label="Kembali ke atas">
         <x-icon name="arrow-up" class="h-5 w-5" />
     </button>

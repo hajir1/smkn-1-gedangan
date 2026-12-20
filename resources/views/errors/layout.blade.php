@@ -12,10 +12,10 @@
 <body class="page-hero !flex min-h-screen items-center !pt-16">
     <div class="mx-auto max-w-xl px-6 text-center">
         <img src="{{ asset('img/static_icon.png') }}" alt="" class="mx-auto h-16 w-16 rounded-full bg-white p-1.5">
-        <p class="mt-8 font-display text-8xl font-semibold text-gold-300">@yield('code')</p>
-        <h1 class="mt-4 font-display text-3xl font-semibold !text-white">@yield('title')</h1>
-        <p class="mt-3 text-brand-100/80">@yield('message')</p>
-        <a href="{{ url('/') }}" class="btn-gold mt-8">Kembali ke Beranda</a>
+        <p class="mt-8 font-display text-3xl font-semibold text-white">@yield('code')</p>
+        <h1 class="mt-4 font-display text-2xl font-semibold !text-white">@yield('title')</h1>
+        <p class="mt-3 text-white">@yield('message')</p>
+        <a href="{{ url('/') }}" class="btn-light mt-8">Kembali ke Beranda</a>
     </div>
 </body>
 </html>

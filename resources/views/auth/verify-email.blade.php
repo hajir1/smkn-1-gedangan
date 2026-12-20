@@ -7,7 +7,7 @@
         <x-auth-session-status class="mb-6" status="Tautan verifikasi baru sudah dikirim ke email Anda." />
     @endif
     @if (session('error'))
-        <div class="mb-6 rounded-xl bg-amber-50 px-4 py-3 text-sm text-amber-800 ring-1 ring-amber-100">{{ session('error') }}</div>
+        <div class="mb-6 rounded-xl bg-amber-50 px-4 py-3 text-sm text-amber-800 border border-amber-100">{{ session('error') }}</div>
     @endif
 
     <div class="flex flex-wrap items-center justify-between gap-4">
@@ -17,7 +17,7 @@
         </form>
         <form method="POST" action="{{ route('logout') }}">
             @csrf
-            <button type="submit" class="text-sm font-semibold text-slate-500 hover:text-brand-800">Keluar</button>
+            <button type="submit" class="text-sm font-semibold text-slate-500 hover:text-brand-700">Keluar</button>
         </form>
     </div>
 </x-guest-layout>

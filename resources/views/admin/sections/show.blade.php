@@ -26,13 +26,13 @@
                         <dt class="text-xs font-bold uppercase tracking-wider text-slate-400">{{ $field->label }}</dt>
                         <dd class="min-w-0">
                             @if ($field->isImage())
-                                <x-media :path="$record->{$field->name}" :alt="$field->label" class="h-48 max-w-md rounded-xl object-contain bg-slate-50 ring-1 ring-slate-100" />
+                                <x-media :path="$record->{$field->name}" :alt="$field->label" class="h-48 max-w-md rounded-xl object-contain bg-slate-50 border border-slate-100" />
                             @elseif ($field->type === 'richtext')
                                 <div class="richtext max-h-96 overflow-y-auto text-sm">{!! $record->{$field->name} !!}</div>
                             @elseif ($field->type === 'url')
                                 <a href="{{ $record->{$field->name} }}" target="_blank" rel="noopener noreferrer" class="break-all text-sm text-brand-700 hover:underline">{{ $record->{$field->name} }}</a>
                             @else
-                                <p class="text-sm font-medium text-brand-950">{{ $record->{$field->name} }}</p>
+                                <p class="text-sm font-medium text-slate-900">{{ $record->{$field->name} }}</p>
                             @endif
                         </dd>
                     </div>
@@ -48,9 +48,9 @@
                 @php($isCollection = $child instanceof \App\Cms\Collection)
                 <a href="{{ $isCollection ? route('admin.collections.index', $child->key) : route('admin.sections.show', $child->key) }}"
                    class="card card-hover flex items-center gap-4 p-5">
-                    <span class="grid h-11 w-11 place-content-center rounded-xl bg-gold-100 text-gold-700"><x-icon :name="$isCollection ? 'users' : 'user'" /></span>
+                    <span class="grid h-11 w-11 place-content-center rounded-xl bg-brand-50 text-brand-700"><x-icon :name="$isCollection ? 'users' : 'user'" /></span>
                     <span class="flex-1">
-                        <span class="block font-semibold text-brand-950">{{ $child->label }}</span>
+                        <span class="block font-semibold text-slate-900">{{ $child->label }}</span>
                         <span class="block text-xs text-slate-500">{{ $isCollection ? $child->model::query()->count() . ' data' : 'Kelola data' }}</span>
                     </span>
                     <x-icon name="chevron-right" class="h-4 w-4 text-slate-300" />

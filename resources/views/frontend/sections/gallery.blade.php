@@ -9,8 +9,8 @@
                 </button>
             @endforeach
         </div>
-        <div x-show="open" x-cloak x-transition.opacity class="fixed inset-0 z-[60] grid place-content-center bg-brand-950/90 p-4" x-on:click="open = null" x-on:keydown.escape.window="open = null">
-            <img :src="open" alt="" class="max-h-[85vh] max-w-full rounded-xl shadow-2xl">
+        <div x-show="open" x-cloak x-transition.opacity class="fixed inset-0 z-[60] grid place-content-center bg-slate-950/90 p-4" x-on:click="open = null" x-on:keydown.escape.window="open = null">
+            <img :src="open" alt="" class="max-h-[85vh] max-w-full rounded-xl">
         </div>
     </div>
 @endif

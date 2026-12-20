@@ -18,7 +18,7 @@
                                <span>No Image</span> <!-- Pesan fallback -->
                            </div>
            @endif
-           <h1 class="text-2xl mt-6 mb-2 ">{{$kepsek->nama}}</h1>
+           <h1 class="text-2xl mt-6 mb-2">{{$kepsek->nama}}</h1>
 
             <blockquote class="prose mb-3 mt-6">
                 <p class="">{!!$kepsek->sambutan!!}</p>
@@ -27,7 +27,7 @@
         </div>
         <div class="items-center pb-6">
 
-                <a href="{{ route('kepsek.edit', [Crypt::encrypt($kepsek->id)]) }}" class="bg-yellow-500 hover:bg-yellow-600 dark:text-yellow-400 transition-all duration-300 ml-4 text-white py-2.5 px-4 rounded-md">Edit Kepala Sekolah</a>
+                <a href="{{ route('kepsek.edit', [Crypt::encrypt($kepsek->id)]) }}" class="bg-brand-500 hover:bg-brand-600 dark:text-brand-400 transition-all duration-300 ml-4 text-white py-2.5 px-4 rounded-md">Edit Kepala Sekolah</a>
             </div>
         </div>
 @endsection

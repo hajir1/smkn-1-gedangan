@@ -6,7 +6,7 @@
 @section("content")
 <div id="main" class="main-content relative flex-1">
         <x-titlepage title="link" quote="data link drive di smkn 1 gedangan" isRoute="route" nameRoute="Tambah link" href="{{ route('drive.create') }}"></x-titlepage>
-        <div class="relative overflow-x-auto shadow-md sm:rounded-lg flex flex-col items-center mt-10 p-5">
+        <div class="relative overflow-x-auto sm:rounded-lg border border-slate-200 flex flex-col items-center mt-10 p-5">
             <table class="w-full text-sm text-left">
                 <thead class="text-xs text-white uppercase bg-black">
                     <tr>
@@ -49,7 +49,7 @@
                 text: "Data link ini akan dihapus secara permanen!",
                 icon: 'warning',
                 showCancelButton: true,
-                confirmButtonColor: '#3085d6',
+                confirmButtonColor: '#0790DA',
                 cancelButtonColor: '#d33',
                 confirmButtonText: 'Ya, hapus!',
                 cancelButtonText: 'Tidak , Batal',

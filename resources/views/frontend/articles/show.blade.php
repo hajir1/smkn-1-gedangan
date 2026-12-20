@@ -17,9 +17,9 @@
                     <x-media :path="$article->image" :alt="$article->title" class="max-h-[34rem] w-full" />
                     <div class="p-6 sm:p-10">
                         <div class="mb-8 flex flex-wrap items-center gap-x-5 gap-y-2 border-b border-slate-100 pb-6 text-sm text-slate-500">
-                            <span class="flex items-center gap-2"><x-icon name="user" class="h-4 w-4 text-gold-500" />{{ $article->writer?->name ?? 'Admin' }}</span>
-                            <span class="flex items-center gap-2"><x-icon name="calendar" class="h-4 w-4 text-gold-500" />{{ $article->created_at->translatedFormat('l, d F Y') }}</span>
-                            <span class="flex items-center gap-2"><x-icon name="eye" class="h-4 w-4 text-gold-500" />{{ number_format($article->view) }} kali dibaca</span>
+                            <span class="flex items-center gap-2"><x-icon name="user" class="h-4 w-4 text-brand-500" />{{ $article->writer?->name ?? 'Admin' }}</span>
+                            <span class="flex items-center gap-2"><x-icon name="calendar" class="h-4 w-4 text-brand-500" />{{ $article->created_at->translatedFormat('l, d F Y') }}</span>
+                            <span class="flex items-center gap-2"><x-icon name="eye" class="h-4 w-4 text-brand-500" />{{ number_format($article->view) }} kali dibaca</span>
                         </div>
                         <div class="richtext">{!! $article->text_content !!}</div>
                     </div>
@@ -33,7 +33,7 @@
                                 <a href="{{ route('readArticle', $item->slug) }}" class="card card-hover group overflow-hidden">
                                     <x-media :path="$item->image" :alt="$item->title" class="aspect-[16/10] w-full" />
                                     <div class="p-4">
-                                        <p class="line-clamp-2 text-sm font-semibold text-brand-950 group-hover:text-brand-700">{{ $item->title }}</p>
+                                        <p class="line-clamp-2 text-sm font-semibold text-slate-900 group-hover:text-brand-700">{{ $item->title }}</p>
                                         <p class="mt-1 text-xs text-slate-400">{{ $item->created_at->translatedFormat('d M Y') }}</p>
                                     </div>
                                 </a>

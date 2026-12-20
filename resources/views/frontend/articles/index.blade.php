@@ -8,10 +8,10 @@
         <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div class="card flex flex-col gap-4 p-4 md:flex-row md:items-center md:justify-between" data-aos="fade-up">
                 <div class="flex flex-wrap gap-2">
-                    <a href="{{ route('artikel', array_filter(['search' => $search])) }}" class="btn-sm btn {{ ! $kategori ? 'bg-brand-800 text-white' : 'bg-slate-100 text-slate-600 hover:bg-slate-200' }}">Semua</a>
+                    <a href="{{ route('artikel', array_filter(['search' => $search])) }}" class="btn-sm btn {{ ! $kategori ? 'bg-brand-500 text-white' : 'bg-slate-100 text-slate-600 hover:bg-slate-200' }}">Semua</a>
                     @foreach ($kategoris as $item)
                         <a href="{{ route('artikel', array_filter(['kategori' => $item->id, 'search' => $search])) }}"
-                           class="btn-sm btn capitalize {{ (string) $kategori === (string) $item->id ? 'bg-brand-800 text-white' : 'bg-slate-100 text-slate-600 hover:bg-slate-200' }}">{{ $item->nama }}</a>
+                           class="btn-sm btn capitalize {{ (string) $kategori === (string) $item->id ? 'bg-brand-500 text-white' : 'bg-slate-100 text-slate-600 hover:bg-slate-200' }}">{{ $item->nama }}</a>
                     @endforeach
                 </div>
                 <form method="GET" action="{{ route('artikel') }}" class="relative md:w-80">
@@ -33,7 +33,7 @@
                             <div class="relative overflow-hidden">
                                 <x-media :path="$artikel->image" :alt="$artikel->title" class="aspect-[16/10] w-full transition duration-700 group-hover:scale-105" />
                                 @if ($artikel->kategoris->isNotEmpty())
-                                    <span class="chip-gold absolute left-4 top-4 capitalize shadow">{{ $artikel->kategoris->first()->nama }}</span>
+                                    <span class="chip !bg-white absolute left-4 top-4 capitalize">{{ $artikel->kategoris->first()->nama }}</span>
                                 @endif
                             </div>
                             <div class="flex flex-1 flex-col p-6">

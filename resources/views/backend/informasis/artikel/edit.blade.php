@@ -37,7 +37,7 @@
                
                 <div class="col-span-10">
                     <x-input-label value="Konten"></x-input-label>
-                    <div id="editor" class="mt-1 shadow-md bg-white block w-full px-3 py-2 border border-gray-300 rounded-md focus:border-blue-500 focus:outline-none" style="height: 300px;">
+                    <div id="editor" class="mt-1 bg-white block w-full px-3 py-2 border border-gray-300 rounded-md focus:border-brand-500 focus:outline-none" style="height: 300px;">
                          {!! old('text_content', $article->text_content) !!}
                     </div>
                     <input type="hidden" name="text_content" id="text_content">
@@ -60,7 +60,7 @@
                                     checked
                                 @endif
                                 @endforeach
-                               class="w-4 h-4 text-blue-600 bg-gray-100 ml-2 border-gray-300 rounded focus:ring-blue-500 dark:focus:ring-blue-600 dark:ring-offset-gray-700 dark:focus:ring-offset-gray-700 focus:ring-2 dark:bg-gray-600 dark:border-gray-500">
+                               class="w-4 h-4 text-brand-700 bg-gray-100 ml-2 border-gray-300 rounded dark:bg-gray-600 dark:border-gray-500">
                               <label for="kategori_id" class="w-full ml-5 py-3 ms-2 text-sm font-medium text-gray-900 dark:text-gray-300">{{$kategori->nama}}</label>
                           </div>
                       </li>
@@ -76,7 +76,7 @@
                         <x-input-error :messages="$errors->get('image')" class="mt-2" />
                       @if (file_exists(public_path('storage/' . $article->image)) && $article->image)
                       <p class="mt-3">Photo saat ini : </p>
-                      <img class="w-40  duration-700  rounded-md object-cover h-auto" src="{{ asset("storage/" . $article->image) }}" alt="">
+                      <img class="w-40 duration-700 rounded-md object-cover h-auto" src="{{ asset("storage/" . $article->image) }}" alt="">
                       @else
                       <p class="mt-3">Photo saat ini : </p>
                       <div class="bg-gray-200 w-40 h-52 grid place-content-center">
@@ -88,7 +88,7 @@
                 <!-- Tombol Submit -->
                 <div class="col-span-6">
                     <button type="submit"
-                            class="inline-block px-6 py-2 text-white bg-yellow-600 rounded-lg shadow hover:bg-yellow-700 focus:bg-yellow-700 focus:outline-none">
+                            class="inline-block px-6 py-2 text-white bg-brand-500 rounded-lg hover:bg-brand-600 focus:bg-brand-600 focus:outline-none">
                         Ubah Artikel
                     </button>
                 </div>

@@ -30,7 +30,7 @@
     </div>
 
     <div class="flex flex-col w-full p-2 sm:w-5/6 md:items-center md:p-3 lg:w-3/5">
-        <div class="w-full flex flex-wrap justify-center gap-2 ">
+        <div class="w-full flex flex-wrap justify-center gap-2">
             @if (file_exists(public_path('storage/' . $tkr->photo_kaprog)) && $tkr->photo_kaprog)
             <img src="{{ asset('storage/' . $tkr->photo_kaprog) }}" class="object-cover w-64 sm:w-64 md:w-52 rounded-t-lg md:rounded-s-lg mt-8" alt="{{ $tkr->photo_kaprog }}">
             @else

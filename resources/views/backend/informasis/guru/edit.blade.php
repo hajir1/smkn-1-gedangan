@@ -5,7 +5,7 @@
 @section("title","Guru")
 
 @section("content")
-    <div id="main" class="main-content flex-1 ">
+    <div id="main" class="main-content flex-1">
         <x-titlepage title="Guru guru" quote="ubah data guru di smkn 1 gedangan" isRoute="route" nameRoute="List Guru" href="{{ route(name: 'guru.index') }}"></x-titlepage>
             <div class="p-4 md:p-5">
                 <form class="space-y-4" enctype="multipart/form-data" method="post" action="{{route("guru.update",Crypt::encrypt($guru->id))}}">
@@ -28,7 +28,7 @@
                                 <x-input-error :messages="$errors->get('photo')" class="mt-2" />
                                 @if (file_exists(public_path('storage/' . $guru->photo)) && $guru->photo)
                                 <p class="mt-3">Photo saat ini : </p>
-                                <img class="w-40  duration-700  rounded-md object-cover h-auto" src="{{ asset("storage/" . $guru->photo) }}" alt="">
+                                <img class="w-40 duration-700 rounded-md object-cover h-auto" src="{{ asset("storage/" . $guru->photo) }}" alt="">
                                 @else
                                 <p class="mt-3">Photo saat ini : </p>
                                 <div class="bg-gray-200 w-40 h-52 grid place-content-center">
@@ -38,7 +38,7 @@
                             </div>
 
                           </div>  
-                          <button type="submit" class=" text-white bg-yellow-700 hover:bg-yellow-800 focus:ring-4 focus:outline-none focus:ring-yellow-300 font-medium rounded-lg text-sm px-5 py-2.5 text-center ">Ubah Guru</button>
+                          <button type="submit" class="text-white bg-brand-500 hover:bg-brand-600 focus:outline-none font-medium rounded-lg text-sm px-5 py-2.5 text-center">Ubah Guru</button>
                         </form>
                     </div>
     </div>

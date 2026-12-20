@@ -36,7 +36,7 @@
     {{-- navbar end --}}
 
 @yield("content")
-<div onclick=" window.scrollTo({top:0,behavior:'smooth'})" class="bg-blue-700 rounded-full w-8 h-8 fixed bottom-10 right-4 grid place-content-center z-50">
+<div onclick=" window.scrollTo({top:0,behavior:'smooth'})" class="bg-brand-500 rounded-full w-8 h-8 fixed bottom-10 right-4 grid place-content-center z-50">
     <i class="fas fa-arrow-up text-white"></i>
 
 </div>
